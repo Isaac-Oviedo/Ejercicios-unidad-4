@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador en array</title>
+</head>
+
+<body>
+    <button onclick="buscarNombre()">Buscar nombre</button>
+
+<script>
+
+function buscarNombre(){
+
+    let nombres = ['Ana', 'Luis', 'Carlos', 'Marta', 'Sofía'];
+    let buscado = prompt("Dime un nombre:");
+    let encontrado = false;
+
+    for(let i = 0; i < nombres.length; i++){
+            if(nombres[i] == buscado){
+            encontrado = true;
+            break;
+        }
+
+    }
+
+    if(encontrado){
+        alert("El nombre SÍ está en la lista");
+    } else {
+        alert("El nombre NO está en la lista");
+    }
+
+}
+
+</script>
+</body>
+</html>

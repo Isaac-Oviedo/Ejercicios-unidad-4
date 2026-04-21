@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login con intentos</title>
+</head>
+
+<body>
+    <button onclick="login()">Iniciar sesión</button>
+
+<script>
+
+function login(){
+
+    let claveCorrecta = "1234";
+    let intentos = 0;
+    let acceso = false;
+
+    while(intentos < 3 && acceso == false){
+
+        let clave = prompt("Introduce la clave:");
+
+        if(clave == claveCorrecta){
+            alert("Acceso concedido");
+            acceso = true;
+        } else {
+            intentos++;
+            alert("Clave incorrecta. Intentos: " + intentos);
+        }
+
+    }
+
+    if(acceso == false){
+        alert("Sistema bloqueado. Has superado los 3 intentos.");
+    }
+
+}
+
+</script>
+</body>
+</html>

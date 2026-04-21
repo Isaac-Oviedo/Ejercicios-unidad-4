@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validador de rango</title>
+</head>
+
+<body>
+    <button onclick="validarRango()">Comprobar número</button>
+
+<script>
+
+function validarRango(){
+
+    let numero = Number(prompt("Introduce un número:"));
+
+    if(numero >= 10 && numero <= 20){
+        alert("El número está entre 10 y 20");
+    } else {
+        alert("El número NO está en el rango");
+    }
+
+}
+
+</script>
+</body>
+</html>

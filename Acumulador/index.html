@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acumulador</title>
+</head>
+
+<body>
+    <button onclick="acumulador()">Sumar números</button>
+
+<script>
+
+function acumulador(){
+
+    let suma = 0;
+    let numero = Number(prompt("Introduce un número (0 para terminar)"));
+
+    while(numero != 0){
+
+        suma = suma + numero;
+
+        numero = Number(prompt("Introduce otro número (0 para terminar)"));
+    }
+
+    alert("La suma total es: " + suma);
+
+}
+
+</script>
+</body>
+</html>
